@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
+  "versionCode": 5,
+  "versionName": "1.4",
   "apkBase64Url": "https://raw.githubusercontent.com/jks211/gasfriend-android/main/GasPrices.apk.b64",
-  "sha256": "fccf6dee9ab24311353866a155c2eaec93974fe957e13da3b80efcfff18d3ec5",
-  "notes": "Fixes the square location marker, web-style map (real dark basemap at night), ZIP-code location override with Clear, and drag-the-map Search here."
+  "sha256": "3682fcb5faa00e039b613eaabeff363a1342416435c5000c26a66e05b904da9f",
+  "notes": "Adds a home-screen widget: long-press your home screen, tap Widgets, add Gas Prices. It pins the cheapest Regular and Premium from your last search, labeled with when they were updated — open the app to refresh them."
 }

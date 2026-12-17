@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
+  "versionCode": 6,
+  "versionName": "1.5",
   "apkBase64Url": "https://raw.githubusercontent.com/jks211/gasfriend-android/main/GasPrices.apk.b64",
-  "sha256": "3682fcb5faa00e039b613eaabeff363a1342416435c5000c26a66e05b904da9f",
-  "notes": "Adds a home-screen widget: long-press your home screen, tap Widgets, add Gas Prices. It pins the cheapest Regular and Premium from your last search, labeled with when they were updated — open the app to refresh them."
+  "sha256": "5b1b63d27523f27acc4df4f9ff8b2c59114e5b77b1b92c30342ac65ab6fea2af",
+  "notes": "Tests Cronet for true background widget updates. After updating, open the app, scroll to the footer, and tap 'Test background fetch (Cronet)' — screenshot the result line. If it says [cronet-ok], periodic background updates (~every 3 hrs) turn on automatically and the widget ↻ button refreshes without opening the app. If it says blocked, the widget keeps showing last in-app prices as before. APK is larger (~1.4 MB) due to Play Services Cronet libraries."
 }

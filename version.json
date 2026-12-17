@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
+  "versionCode": 12,
+  "versionName": "2.0.1",
   "apkBase64Url": "https://raw.githubusercontent.com/jks211/gasfriend-android/main/GasPrices.apk.b64",
-  "sha256": "ca199474a2d4c741ff5d150f4d1d50f7e28bd35aeca6da739d9f6831e38ac32f",
-  "notes": "Gas Friend 2.0: renamed from Gas Prices with a new icon. Settings map styles now include animated vector maps \u2014 try Liberty (Google-like) first for smooth Google-Maps-style zoom and pan, plus Positron Light, Bright, Fiord, and Dark Vector \u2014 and more raster styles: Humanitarian, CyclOSM, National Geographic, Ocean, and Shaded Relief. All previous styles are kept. Actual Google map tiles need a Google API key, so Liberty is the closest keyless match."
+  "sha256": "2a8a44692950dc2ccaf788ec0e3fa10b18437ddc9590fe59590bff2b85d304b4",
+  "notes": "Fixes the stuck 'Update available' banner: the app now reads its version from the installed package instead of a hardcoded number that went stale at 2.0. After installing 2.0.1 the banner disappears and Check for updates reports you're on the latest version."
 }

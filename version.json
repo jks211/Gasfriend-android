@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
+  "versionCode": 9,
+  "versionName": "1.8",
   "apkBase64Url": "https://raw.githubusercontent.com/jks211/gasfriend-android/main/GasPrices.apk.b64",
-  "sha256": "5f650bb478095ef725f1e31695c4bcd15d6a36b01dac34b660a690783b0722dd",
-  "notes": "Location now shows your ZIP code instead of latitude/longitude \u2014 e.g. 'Near you \u00b7 ZIP 33706 \u00b7 Treasure Island, FL' in the app and on all widget sizes. Map-center searches show that area's ZIP too. Open the app once after updating so the widget header picks up the ZIP label."
+  "sha256": "9191b57563b5237e2e537bd5404d91df1860650b9d52d76e6bd265d818d174c5",
+  "notes": "Location search now takes a ZIP, city, or street address \u2014 tap the Location box, type e.g. 'Clearwater, FL' or a street address, and Search. If a city name matches several places, pick the right one from the list. Clear returns to your GPS location. House numbers are never shown or stored."
 }

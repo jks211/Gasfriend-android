@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
+  "versionCode": 8,
+  "versionName": "1.7",
   "apkBase64Url": "https://raw.githubusercontent.com/jks211/gasfriend-android/main/GasPrices.apk.b64",
-  "sha256": "663afc79d93cb7c3f5e15062d3e9a345813951c9a713a649c0caa0e6b570abcd",
-  "notes": "New widget sizes: long-press your home screen, tap Widgets, choose Gas Prices Small (2x2), Gas Prices (4x2), Gas Prices Large (4x4), or Gas Prices Full Pane (full home-screen pane with a 12-station list). Widgets render instantly from the cached station list, show loading progress while a background refresh pulls a fresh list, and tapping a price or station opens the app focused on that listing (card highlighted, map centered). Open the app once after updating to populate the cached list."
+  "sha256": "5f650bb478095ef725f1e31695c4bcd15d6a36b01dac34b660a690783b0722dd",
+  "notes": "Location now shows your ZIP code instead of latitude/longitude \u2014 e.g. 'Near you \u00b7 ZIP 33706 \u00b7 Treasure Island, FL' in the app and on all widget sizes. Map-center searches show that area's ZIP too. Open the app once after updating so the widget header picks up the ZIP label."
 }

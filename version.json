@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "2.0",
   "apkBase64Url": "https://raw.githubusercontent.com/jks211/gasfriend-android/main/GasPrices.apk.b64",
-  "sha256": "457c72d0fcff6e4a41c03f746c8ec18c9a8e7887c1109825bd7ab1c87c9517a1",
-  "notes": "New Settings tab: pick your map style (Match theme, OpenStreetMap, Esri Street, Light Gray, Dark Gray, Satellite, Topo, or OpenTopoMap) with previews, set default distance and default sort, and set a default location by ZIP, city, or street address. Also includes theme, price-gradient toggle, background-update interval, Cronet test, and Check for updates in Settings."
+  "sha256": "ca199474a2d4c741ff5d150f4d1d50f7e28bd35aeca6da739d9f6831e38ac32f",
+  "notes": "Gas Friend 2.0: renamed from Gas Prices with a new icon. Settings map styles now include animated vector maps \u2014 try Liberty (Google-like) first for smooth Google-Maps-style zoom and pan, plus Positron Light, Bright, Fiord, and Dark Vector \u2014 and more raster styles: Humanitarian, CyclOSM, National Geographic, Ocean, and Shaded Relief. All previous styles are kept. Actual Google map tiles need a Google API key, so Liberty is the closest keyless match."
 }

@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
+  "versionCode": 4,
+  "versionName": "1.3",
   "apkBase64File": "NovaMusicBridge.apk.b64",
   "apkBase64Url": "https://raw.githubusercontent.com/jks211/gasfriend-android/main/nova-bridge/NovaMusicBridge.apk.b64",
-  "sha256": "00accb83ad442b2a0ad0afca229708b6c011a1e0e057ebd38515b2dff5836099",
-  "notes": "Adds Gas-Friend-style in-app updating: the app checks its public update feed on launch (and via Check for updates), shows an update banner when a newer version exists, and downloads + SHA-256-verifies the update before opening Android's installer. Internet permission is used only for update checks/downloads; music commands still arrive locally as replies to the bridge notification."
+  "sha256": "e05fcd4b841a993c955c548d7d564639f01e5631b435042f26b2669c7bf2f140",
+  "notes": "Adds a polling command channel: Muse's notification reader filters out the bridge notification, so Nova now writes commands to command.json in the feed folder and the bridge polls it every 5s (15s/30s selectable on the setup screen; slower = less battery). Each command runs once and only if issued within 3 minutes. Notification reply remains as a fallback. Setup screen and notification now show polling status and the last executed command."
 }

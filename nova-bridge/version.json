@@ -1,0 +1,8 @@
+{
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apkBase64File": "NovaMusicBridge.apk.b64",
+  "apkBase64Url": "https://raw.githubusercontent.com/jks211/gasfriend-android/main/nova-bridge/NovaMusicBridge.apk.b64",
+  "sha256": "00accb83ad442b2a0ad0afca229708b6c011a1e0e057ebd38515b2dff5836099",
+  "notes": "Adds Gas-Friend-style in-app updating: the app checks its public update feed on launch (and via Check for updates), shows an update banner when a newer version exists, and downloads + SHA-256-verifies the update before opening Android's installer. Internet permission is used only for update checks/downloads; music commands still arrive locally as replies to the bridge notification."
+}

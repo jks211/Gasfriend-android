@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
+  "versionCode": 5,
+  "versionName": "1.4",
   "apkBase64File": "NovaMusicBridge.apk.b64",
   "apkBase64Url": "https://raw.githubusercontent.com/jks211/gasfriend-android/main/nova-bridge/NovaMusicBridge.apk.b64",
-  "sha256": "e05fcd4b841a993c955c548d7d564639f01e5631b435042f26b2669c7bf2f140",
-  "notes": "Adds a polling command channel: Muse's notification reader filters out the bridge notification, so Nova now writes commands to command.json in the feed folder and the bridge polls it every 5s (15s/30s selectable on the setup screen; slower = less battery). Each command runs once and only if issued within 3 minutes. Notification reply remains as a fallback. Setup screen and notification now show polling status and the last executed command."
+  "sha256": "34ee0c555a8480281d4f776d07b73f051969d069753384b4eb1297c5690ea7f1",
+  "notes": "Dual-source command polling: GitHub's raw CDN served stale command.json for minutes, expiring real commands before the phone saw them, while jsDelivr served the newest immediately. The bridge now polls both jsDelivr (primary) and GitHub raw (fallback) every cycle and executes the freshest valid command; command expiry widened from 3 to 10 minutes. Setup screen shows per-source poll results and which source delivered the last command."
 }

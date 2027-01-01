@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "2.0.2",
+  "versionCode": 14,
+  "versionName": "2.0.3",
   "apkBase64Url": "https://raw.githubusercontent.com/jks211/gasfriend-android/main/GasPrices.apk.b64",
-  "sha256": "0afa1a09ac987bf6fd16fce94b17e6e2a09c66ea0dfa8d5cd3d19ea7e3b4ba23",
-  "notes": "Cached list fix: the app now renders your last station list instantly on launch (with its updated time) and refreshes behind it, instead of skeleton placeholders; a failed refresh keeps the cached list visible. Widget updated label now shows the actual fetch time and keeps aging instead of sticking on 'just now'. Button fixes: Refresh icon and text inline, Prices/Settings tabs centered without overlapping the map, compact map attribution, and the widget refresh button moved to the far right with a bigger tap target."
+  "sha256": "9bbd6b533b82d2ee1ad141a3926c4a3835e96f06294f71c2492ccf4a69a3ad07",
+  "notes": "Widget refresh fix: tapping the widget refresh button now reliably updates prices. Cronet was failing to resolve gasbuddy.com (DNS) on this phone while the in-app fetch worked, and the old widget path ran the fetch in a background process Android could kill mid-fetch. Now the tap opens a brief refreshing card, tries Cronet with a rebuilt engine (QUIC off, DNS retry), and falls back to the proven in-app fetch if Cronet fails, labeling the source honestly (e.g. 'Updated via in-app fetch (Cronet DNS failed)'). Failure footer is amber with the exact stage and opens Settings; Settings explains the Cronet DNS issue in plain language. Periodic background updates stay off until a Cronet fetch succeeds."
 }
